@@ -69,3 +69,40 @@ nav ul li a:hover {
     display: flex;
   }
 }
+/* ========================= */
+/* AJUSTES PARA MOBILE       */
+/* ========================= */
+
+/* 1️⃣ Imagens responsivas */
+img {
+  max-width: 100%;   /* a imagem nunca ultrapassa a largura da tela */
+  height: auto;      /* mantém proporção */
+  display: block;    /* remove espaços extras */
+}
+
+/* 2️⃣ Fontes e botões legíveis */
+body {
+  font-size: 16px;   /* texto legível em celulares */
+}
+
+button, a {
+  padding: 10px 15px; /* botões maiores para toque com o dedo */
+  font-size: 1rem;    /* fonte legível */
+}
+
+/* 3️⃣ Ajustes para telas pequenas */
+@media (max-width: 600px) {
+
+  .container {
+    padding: 10px;       /* menos espaço nas laterais */
+  }
+
+  h1, h2, h3 {
+    font-size: 1.2rem;   /* títulos menores em celular */
+  }
+
+  nav {
+    font-size: 0.9rem;   /* menu menor para caber na tela */
+  }
+
+}
