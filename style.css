@@ -1,0 +1,71 @@
+/* ===============================
+   MENU PRINCIPAL
+=============================== */
+
+/* Nav principal */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #333; /* fundo do menu */
+  color: #fff;
+}
+
+/* Lista de links horizontal */
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+/* Links */
+nav ul li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav ul li a:hover {
+  color: #f0a500; /* cor ao passar o mouse */
+}
+
+/* Ícone hambúrguer escondido no desktop */
+.menu-toggle {
+  display: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* ===============================
+   RESPONSIVO PARA SMARTPHONES
+=============================== */
+@media (max-width: 600px) {
+  /* Lista de links fica vertical e escondida inicialmente */
+  nav ul {
+    flex-direction: column;
+    width: 100%;
+    display: none; /* aparece ao clicar no hambúrguer */
+    background-color: #333;
+  }
+
+  /* Cada item ocupa a largura completa */
+  nav ul li {
+    text-align: center;
+    padding: 10px 0;
+    border-top: 1px solid #444;
+  }
+
+  /* Ícone hambúrguer visível */
+  .menu-toggle {
+    display: block;
+  }
+
+  /* Quando ativo, o menu aparece */
+  nav ul.active {
+    display: flex;
+  }
+}
